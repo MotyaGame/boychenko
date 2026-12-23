@@ -1,0 +1,85 @@
+* { margin: 0; padding: 0; box-sizing: border-box }
+
+:root {
+  --bg: #121417;
+  --surface: #1a1d22;
+  --surface-alt: #15181c;
+  --ink: #f3f1ed;
+  --muted: #a4a9b3;
+  --accent: #d97742;
+  --accent-deep: #b85c2b;
+  --line: #2b303a;
+  --badge-new: #2a7f78;
+  --badge-full: #525866;
+  --danger: #e05252;
+  --backdrop: rgba(6, 8, 11, 0.78);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+
+}
+
+.wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 680px; }
+
+.header {
+  position: relative;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.header-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 0; }
+.brand { font-size: 1.35rem; font-weight: 800; letter-spacing: 0.08em; color: var(--ink); text-decoration: none; }
+.brand-dot { color: var(--accent); }
+.nav { width: 100%; }
+.nav-list { list-style: none; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+.nav-list a { color: var(--muted); text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
+.nav-list a:hover { color: var(--ink); }
+
+.main { flex: 1 0 auto; }
+.eyebrow { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); font-weight: 700; margin-bottom: 6px; }
+
+.hero { padding: 68px 0; border-bottom: 1px solid var(--line); background: var(--surface-alt); }
+.hero-grid { display: flex; flex-direction: column; gap: 28px; }
+.hero h1 { font-size: 2.1rem; line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 14px; }
+.hero-lead { color: var(--muted); max-width: 54ch; margin-bottom: 24px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.metric { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); padding: 16px; }
+.metric-num { display: block; font-size: 1.35rem; font-weight: 700; }
+.metric-label { font-size: 0.85rem; color: var(--muted); }
+
+.btn { display: inline-block; padding: 11px 20px; border: 1px solid var(--accent); text-decoration: none; font: inherit; font-weight: 600; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease; }
+.btn-solid { background: var(--accent); color: var(--ink); }
+.btn-solid:hover { background: var(--accent-deep); border-color: var(--accent-deep); }
+.btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+.section { padding: 64px 0; }
+.section-alt { background: var(--surface-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.section-head { margin-bottom: 28px; }
+.section h2 { font-size: 1.65rem; letter-spacing: -0.01em; }
+
+.cards { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.card { background: var(--surface); border: 1px solid var(--line); overflow: hidden; transition: transform 0.2s ease, border-color 0.2s ease; }
+.card:hover { transform: translateY(-4px); border-color: var(--accent); }
+.card-media { position: relative; height: 170px; }
+.media-svg { width: 100%; height: 100%; display: block; }
+.card-body { padding: 18px; display: flex; flex-direction: column; gap: 6px; }
+.card-body h3 { font-size: 1.15rem; }
+.card-body p { color: var(--muted); font-size: 0.92rem; }
+
+.table-box { overflow-x: auto; border: 1px solid var(--line); background: var(--surface); }
+.schedule { width: 100%; border-collapse: collapse; min-width: 540px; }
+.schedule th, .schedule td { padding: 14px 16px; border-bottom: 1px solid var(--line); text-align: left; }
+.schedule th { color: var(--muted); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; }
+
+.footer { background: var(--surface); border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: 0.92rem; }
+.footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
