@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пробное занятие — KINETIK</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header class="header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">KINETIK<span class="brand-dot">.</span></a>
+      <nav class="nav" aria-label="Навигация">
+        <ul class="nav-list">
+          <li><a href="index.html#programs">Программы</a></li>
+          <li><a href="index.html#schedule">Расписание</a></li>
+          <li><a href="trial.html">Запись</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section" aria-labelledby="trial-title">
+      <div class="wrap narrow">
+        <p class="eyebrow">Первый визит</p>
+        <h1 id="trial-title">Запись на пробное занятие</h1>
+        <form class="form-card" action="#" method="post">
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" required minlength="2">
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" required pattern="\+?[0-9\s\-()]{10,18}" placeholder="+7 700 000 00 00">
+          </div>
+          <div class="field">
+            <label for="program">Направление</label>
+            <select id="program" name="program" required>
+              <option value="">Выберите направление</option>
+              <option value="strength">Iron Foundation</option>
+              <option value="metcon">Engine Lab</option>
+              <option value="mobility">Flow &amp; Align</option>
+              <option value="cycle">Velodrome HIIT</option>
+              <option value="pilates">Reformer Core</option>
+              <option value="boxing">Ring Conditioning</option>
+            </select>
+          </div>
+          <fieldset class="field">
+            <legend>Удобное время</legend>
+            <label class="radio-item"><input type="radio" name="slot" value="morning" required> Утро</label>
+            <label class="radio-item"><input type="radio" name="slot" value="day"> День</label>
+            <label class="radio-item"><input type="radio" name="slot" value="evening"> Вечер</label>
+          </fieldset>
+          <div class="field">
+            <label class="radio-item"><input id="exp" name="exp" type="checkbox"> Есть опыт тренировок</label>
+          </div>
+          <div class="field">
+            <label for="note">Комментарий</label>
+            <textarea id="note" name="note" rows="4"></textarea>
+          </div>
+          <button class="btn btn-solid" type="submit">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="footer">
+    <div class="wrap footer-row">
+      <p>пр. Ленина, 42 · +7 (700) 555-01-90 · team@kinetik.example</p>
+      <p>© 2026 KINETIK</p>
+    </div>
+  </footer>
+</body>
+</html>
