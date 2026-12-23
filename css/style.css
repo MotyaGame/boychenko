@@ -106,3 +106,24 @@ input[type="radio"], input[type="checkbox"] { width: auto; }
 @media (min-width: 1280px) {
   .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+@keyframes riseIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.hero, .card { animation: riseIn 0.5s ease both; }
+.has-dropdown { position: relative; }
+.dropdown { position: absolute; top: 100%; left: 0; min-width: 210px; list-style: none; background: var(--surface); border: 1px solid var(--line); padding: 8px 0; opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease; z-index: 40; }
+.has-dropdown:hover .dropdown, .has-dropdown:focus-within .dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+.dropdown a { display: block; padding: 9px 16px; }
+[data-tooltip] { position: relative; cursor: help; }
+[data-tooltip]::after { content: attr(data-tooltip); position: absolute; left: 0; bottom: calc(100% + 6px); background: var(--ink); color: var(--bg); padding: 6px 10px; font-size: 0.78rem; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; }
+[data-tooltip]:hover::after, [data-tooltip]:focus-visible::after { opacity: 1; }
+.modal { position: fixed; inset: 0; background: var(--backdrop); display: grid; place-items: center; padding: 18px; opacity: 0; visibility: hidden; transition: opacity 0.25s ease, visibility 0.25s ease; z-index: 60; }
+.modal:target { opacity: 1; visibility: visible; }
+.modal-box { position: relative; width: 100%; max-width: 460px; background: var(--surface); border: 1px solid var(--line); padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+.modal-close { position: absolute; top: 14px; right: 16px; color: var(--ink); text-decoration: none; font-size: 1.5rem; line-height: 1; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0c0e11; --surface: #15181e; --surface-alt: #101318; --ink: #f7f5f0; --muted: #b0b6c2; --line: #262c36; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

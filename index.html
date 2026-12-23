@@ -14,7 +14,14 @@
         <ul class="nav-list">
           <li><a href="#programs">Программы</a></li>
           <li><a href="#schedule">Расписание</a></li>
-          <li><a href="trial.html">Запись</a></li>
+          <li class="has-dropdown">
+            <a href="trial.html">Запись</a>
+            <ul class="dropdown">
+              <li><a href="trial.html">Пробное занятие</a></li>
+              <li><a href="#schedule">Расписание</a></li>
+              <li><a href="#modal-membership">Абонементы</a></li>
+            </ul>
+          </li>
           <li><a href="#contacts">Контакты</a></li>
         </ul>
       </nav>
@@ -30,7 +37,7 @@
           <p class="hero-lead">Малые группы, честная нагрузка и расписание, которое подстраивается под рабочий день.</p>
           <div class="hero-actions">
             <a class="btn btn-solid" href="trial.html">Пробное занятие</a>
-            <a class="btn btn-ghost" href="#schedule">Смотреть расписание</a>
+            <a class="btn btn-ghost" href="#modal-membership">Тарифы и правила</a>
           </div>
         </div>
         <aside class="hero-metrics" aria-label="Показатели клуба">
@@ -62,7 +69,7 @@
               <h3>Iron Foundation</h3>
               <p>Тренер: Мария Кравцова</p>
               <p>Длительность: 60 мин</p>
-              <p>Уровень: средний</p>
+              <p data-tooltip="Подходит для уверенной базы">Уровень: средний</p>
             </div>
           </article>
 
@@ -168,5 +175,14 @@
     </div>
   </footer>
   <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  <div id="modal-membership" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <a class="modal-close" href="#programs" aria-label="Закрыть окно">×</a>
+      <p class="eyebrow">Клубный формат</p>
+      <h2 id="modal-title">Условия первого визита</h2>
+      <p>Возьмите чистую спортивную обувь и полотенце. Вводный инструктаж с тренером уже включён.</p>
+      <a class="btn btn-solid" href="trial.html">Записаться на пробный визит</a>
+    </div>
+  </div>
 </body>
 </html>
